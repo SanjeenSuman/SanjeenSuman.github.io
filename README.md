@@ -1,39 +1,46 @@
-# 🌐 Sanjeen Suman - GitHub Pages
+# 🌐 Sanjeen Suman - Portfolio
 
-Welcome to my personal GitHub Pages site: [SanjeenSuman.github.io](https://SanjeenSuman.github.io) 🚀  
+Welcome to my GitHub Pages site: [SanjeenSuman.github.io](https://SanjeenSuman.github.io) 🚀  
 
-This site is a collection of my projects, blogs, and experiments in technology.  
-It serves as my online portfolio where I share my learning journey and showcase the work I am most proud of.  
-
----
-
-## 🔹 About Me
-Hi! I'm **Sanjeen Suman**, passionate about technology, innovation, and solving real-world problems through coding and design.  
-I love exploring new tools, contributing to open-source, and building projects that create an impact.
+This site serves as my **professional portfolio**, highlighting my projects, technical skills, and contributions in the field of technology and engineering.
 
 ---
 
-## 🔹 What You’ll Find Here
-- 📂 My projects and demos  
-- 📝 Blog posts on technology & problem solving  
-- ⚡ Experiments with web apps, automation, and open-source tools  
-- 🎯 Showcasing my learning journey in tech  
+## 👨‍💻 About Me
+I am **Sanjeen Suman**, a technology enthusiast with a strong interest in **VLSI design, software development, and innovative engineering solutions**.  
+My work focuses on solving real-world challenges, building impactful projects, and continuously learning cutting-edge technologies.
 
 ---
 
-## 🔹 How to Navigate
-- Visit the homepage → [SanjeenSuman.github.io](https://SanjeenSuman.github.io)  
-- Browse through different sections (Projects, Blogs, Portfolio)  
-- Check out repositories linked to my GitHub  
+## 🛠️ Technical Skills
+- **Hardware Design:** VLSI, Digital Circuits, FPGA, RTL Design  
+- **Software Development:** C, C++, Python  
+- **EDA & Tools:** Yosys, OpenSTA, Git/GitHub, Linux  
+- **Other Areas:** Algorithms, Problem Solving, Open Source Contributions  
 
 ---
 
-## 🔹 Connect With Me
-- 💻 [GitHub](https://github.com/SanjeenSuman)  
-- ✉️ Reach me via email (add your email here)  
-- 🔗 (Add LinkedIn/Portfolio links if you want)
+## 📂 Featured Projects
+- 🔹 **[Project 1 Title](#)** – Short description (tech stack + outcome)  
+- 🔹 **[Project 2 Title](#)** – Short description (tech stack + outcome)  
+- 🔹 **[Project 3 Title](#)** – Short description (tech stack + outcome)  
+
+👉 Visit my portfolio site for the complete list: [SanjeenSuman.github.io](https://SanjeenSuman.github.io)
 
 ---
 
-✨ *This site is constantly evolving, so stay tuned for more updates!*  
+## 📈 Goals
+- Advance in **VLSI physical design & STA (Static Timing Analysis)**  
+- Contribute to **open-source hardware/software projects**  
+- Build tools and solutions that enhance design productivity  
 
+---
+
+## 📫 Connect With Me
+- **GitHub:** [github.com/SanjeenSuman](https://github.com/SanjeenSuman)  
+- **LinkedIn:** (Add your LinkedIn link here)  
+- **Email:** (Add your professional email here)  
+
+---
+
+✨ *This portfolio is continuously updated with my latest projects and achievements.*
